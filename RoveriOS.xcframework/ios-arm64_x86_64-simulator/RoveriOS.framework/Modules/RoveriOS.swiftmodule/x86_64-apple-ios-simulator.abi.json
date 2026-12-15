@@ -12752,6 +12752,116 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "s3Name",
+            "printedName": "s3Name",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8RoveriOS13ScrapeRequestV6s3NameSSSgvp",
+            "mangledName": "$s8RoveriOS13ScrapeRequestV6s3NameSSSgvp",
+            "moduleName": "RoveriOS",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8RoveriOS13ScrapeRequestV6s3NameSSSgvg",
+                "mangledName": "$s8RoveriOS13ScrapeRequestV6s3NameSSSgvg",
+                "moduleName": "RoveriOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8RoveriOS13ScrapeRequestV6s3NameSSSgvs",
+                "mangledName": "$s8RoveriOS13ScrapeRequestV6s3NameSSSgvs",
+                "moduleName": "RoveriOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8RoveriOS13ScrapeRequestV6s3NameSSSgvM",
+                "mangledName": "$s8RoveriOS13ScrapeRequestV6s3NameSSSgvM",
+                "moduleName": "RoveriOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(delegateUUID:userId:applicationId:account:password:cookiesBase64:merchantId:javascript:javascriptUrl:javascriptVersion:fromDate:toDate:serviceGroupRequests:tier1BatchSize:tier2BatchSize:tier3BatchSize:receiptsBatchSize:collectItemInfo:collectSourceData:isEphemeral:isConnectionOnly:hasBackend:allowUserInteractionRequired:exclusivityId:extraInfo:appInfo:featureFlags:proxy:isUnitTest:isBackgroundAppRefresh:overrideMimicDesktopIfPossible:overrideWebviewBlockImageLoading:allowServerInteractionRequired:roverLicense:)",
@@ -50511,84 +50621,84 @@
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "BooleanLiteral",
-      "offset": 5779,
+      "offset": 6513,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "BooleanLiteral",
-      "offset": 7055,
+      "offset": 7789,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "BooleanLiteral",
-      "offset": 7230,
+      "offset": 7964,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "Array",
-      "offset": 7504,
+      "offset": 8238,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "IntegerLiteral",
-      "offset": 7640,
+      "offset": 8374,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "IntegerLiteral",
-      "offset": 7847,
+      "offset": 8581,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "IntegerLiteral",
-      "offset": 8339,
+      "offset": 9073,
       "length": 7,
       "value": "500000"
     },
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "IntegerLiteral",
-      "offset": 8627,
+      "offset": 9361,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "FloatLiteral",
-      "offset": 9115,
+      "offset": 9849,
       "length": 3,
       "value": "3.0"
     },
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "BooleanLiteral",
-      "offset": 9377,
+      "offset": 10111,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "BooleanLiteral",
-      "offset": 9905,
+      "offset": 10639,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/rjbowli\/Development\/smallplanet\/smallplanet_RoveriOS_SDK\/RoveriOS\/Rover+Background.swift",
       "kind": "BooleanLiteral",
-      "offset": 10146,
+      "offset": 10880,
       "length": 4,
       "value": "true"
     },
@@ -50597,7 +50707,7 @@
       "kind": "StringLiteral",
       "offset": 102,
       "length": 9,
-      "value": "\"v0.4.61\""
+      "value": "\"v0.4.62\""
     }
   ]
 }

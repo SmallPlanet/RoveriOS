@@ -14,11 +14,11 @@
 		</data>
 		<key>Modules/RoveriOS.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		YDPDhAfW4MfQnapVSXlM3lHp8xc=
+		OJWKDdcgV04wGjxhblGudBDki6g=
 		</data>
 		<key>Modules/RoveriOS.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		zxA5dLCHFkBUYovUwo/J+Euw6mc=
+		asNx4L4W9UxEKCjXmId4xbOJWMc=
 		</data>
 		<key>Modules/RoveriOS.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -26,19 +26,19 @@
 		</data>
 		<key>Modules/RoveriOS.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		zxA5dLCHFkBUYovUwo/J+Euw6mc=
+		asNx4L4W9UxEKCjXmId4xbOJWMc=
 		</data>
 		<key>Modules/RoveriOS.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		yeyVpPHtGYvTIMo509/yQCsh8fw=
+		C6wLIFq87Zn8jkLV90VA86wWRAg=
 		</data>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		YDPDhAfW4MfQnapVSXlM3lHp8xc=
+		OJWKDdcgV04wGjxhblGudBDki6g=
 		</data>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		kbGZ11IhxEvFVPq3cp0BavqQP/I=
+		Ru1sN1U6UjXZ4XxaPqOueW+vxZw=
 		</data>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		kbGZ11IhxEvFVPq3cp0BavqQP/I=
+		Ru1sN1U6UjXZ4XxaPqOueW+vxZw=
 		</data>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		4DyhSNxKxp6L6sbmzBrK41mf2JE=
+		Rpl4mMYr4TXsi4rMX1qBB3zmC+M=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,14 +70,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CQfM5PACQmkkGM9HhvzcJVJnfxfdXTEH31rcmPDQuYY=
+			gmb35Bz5wk6bOyGVtc7VCBG+fGJ4r6zjIkvByoENRT8=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vbAyn3alWH5DgLD40nydpFcNFoL/sAPIEGL2cYqXS14=
+			GQpQBIidoslYe1ZmMF370ECUyT7eVybDrrKkFrwiiSY=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -91,28 +91,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vbAyn3alWH5DgLD40nydpFcNFoL/sAPIEGL2cYqXS14=
+			GQpQBIidoslYe1ZmMF370ECUyT7eVybDrrKkFrwiiSY=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IXMNQK26UxR7FmMDpQ45aj1P346zicud4uQULDCosr4=
+			qRbxYj1eBK/lZoPE058YpYura6W4fuOe6GqBk1LXIJ0=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CQfM5PACQmkkGM9HhvzcJVJnfxfdXTEH31rcmPDQuYY=
+			gmb35Bz5wk6bOyGVtc7VCBG+fGJ4r6zjIkvByoENRT8=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			U5m/anxtkgZLmkjDTkduM+M8RqgO/8xSOyPxMhBYKYk=
+			Lz/GxetS3DjfVNFIkWkVNcPZpxVBWHVRnXJKKvjQ3us=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -126,14 +126,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			U5m/anxtkgZLmkjDTkduM+M8RqgO/8xSOyPxMhBYKYk=
+			Lz/GxetS3DjfVNFIkWkVNcPZpxVBWHVRnXJKKvjQ3us=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			siGmpqwOFvEGLNO+E8ejm5m54Mk6+HgXqKDdlt7MUCM=
+			58t+yBiB2XwxGtlKyKVVu14wsj64VT2amaQz7OPxPBc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

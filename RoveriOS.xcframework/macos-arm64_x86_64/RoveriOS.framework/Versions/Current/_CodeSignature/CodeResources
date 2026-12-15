@@ -22,14 +22,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vd5rphqoEB4tLF3rNWxY60mGBDK683HUA/iSquhEGQs=
+			RIQ3FUmIfasKCSPkUQlgNeEcdchNQTazdguw/vYMJis=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KnNdM/L1t9j4r7KxFoyAy7mk2ix1JEKIAW1BIznHl5Q=
+			E4lP3Jgs2ScOg1vxNgylQbNMFg1oNVc/C6BM7CwL+cI=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/arm64-apple-macos.swiftdoc</key>
@@ -43,28 +43,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KnNdM/L1t9j4r7KxFoyAy7mk2ix1JEKIAW1BIznHl5Q=
+			E4lP3Jgs2ScOg1vxNgylQbNMFg1oNVc/C6BM7CwL+cI=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/arm64-apple-macos.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YaIn7wWkfYBeYXaYz49D/JFXYOY+2yv9fgn4oSEDjbw=
+			d8jF2Rg+rbFGhQRAoIQO8qTBSg4tE89GHJmldYGoEFk=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-macos.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vd5rphqoEB4tLF3rNWxY60mGBDK683HUA/iSquhEGQs=
+			RIQ3FUmIfasKCSPkUQlgNeEcdchNQTazdguw/vYMJis=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ho2I0d4ykVjulFSNCeIxloD5hs2mfLlba5pBYGb0VKY=
+			IzOVO0kuJohFK8r9T6Kw/YpR38+3ufjwiKSF5Mr6ZO0=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-macos.swiftdoc</key>
@@ -78,14 +78,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ho2I0d4ykVjulFSNCeIxloD5hs2mfLlba5pBYGb0VKY=
+			IzOVO0kuJohFK8r9T6Kw/YpR38+3ufjwiKSF5Mr6ZO0=
 			</data>
 		</dict>
 		<key>Modules/RoveriOS.swiftmodule/x86_64-apple-macos.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+depnzNAzVtI9V0bfFRrB8ttcc5XU31ueod2EwPYkv8=
+			6aR8484t2mwrSOBiE27z5L4AOzDD469opDtnUMq3h1I=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
